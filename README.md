@@ -11,16 +11,16 @@
 
 https://github.com/user-attachments/assets/5dd1a8b4-a906-46f0-9ee9-4979cffd3169
 
-![Backmarks for Windows](images/library.png)
+![Backmarks for Windows](https://github.com/user-attachments/assets/bee73c0d-0d16-49c6-a0da-3d52f41af418)
 
 <table>
   <tr>
-    <td width="50%"><img src="images/health.png" alt="Bookmark health"><br><b>Bookmark health</b></td>
-    <td width="50%"><img src="images/history.png" alt="History, kept forever"><br><b>History, kept forever</b></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/791cc6b9-9f9f-4946-a8c8-32a7aac0cd75" alt="Bookmark health"><br><b>Bookmark health</b></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/5d6a8b96-1405-455e-97c9-99989387f81d" alt="History, kept forever"><br><b>History, kept forever</b></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/private-folders.png" alt="Private folders"><br><b>Private folders</b></td>
-    <td width="50%"><img src="images/quick-find.png" alt="Quick find"><br><b>Quick find</b></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/fe20a352-50f0-43b3-8299-1b4c41b31102" alt="Private folders"><br><b>Private folders</b></td>
+    <td width="50%"><img src="https://github.com/user-attachments/assets/894cd8c7-f507-4b8a-b174-aeda656bc4c1" alt="Quick find"><br><b>Quick find</b></td>
   </tr>
 </table>
 
