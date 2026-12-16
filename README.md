@@ -9,7 +9,22 @@
   <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.2/Backmarks-Windows-0.32.2-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a> · <a href="https://github.com/Backwatcher/backmarks-releases">Backmarks for Mac</a>
 </p>
 
+https://github.com/user-attachments/assets/56e1a142-aeb7-4e3f-8d4f-e8761592f862
+
+*Filmed on the Mac version. The Windows version has the same design (Safari is Mac only). The pictures below are from Windows.*
+
 ![Backmarks for Windows](images/library.png)
+
+<table>
+  <tr>
+    <td width="50%"><img src="images/health.png" alt="Bookmark health"><br><b>Bookmark health</b></td>
+    <td width="50%"><img src="images/history.png" alt="History, kept forever"><br><b>History, kept forever</b></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="images/private-folders.png" alt="Private folders"><br><b>Private folders</b></td>
+    <td width="50%"><img src="images/quick-find.png" alt="Quick find"><br><b>Quick find</b></td>
+  </tr>
+</table>
 
 Backmarks brings the bookmarks and browsing history from your browsers into one library on your computer. It sorts them into folders for you, finds the duplicates, lets you organize everything the way you want, and then **sends your organized bookmarks back to your browsers.**
 
@@ -148,8 +163,3 @@ Works on Windows 10 and Windows 11 (64-bit). On a Mac? Get [Backmarks for Mac](h
 
 ## Private by design
 No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.
-
-![Health](images/health.png)
-![History](images/history.png)
-![Private folders](images/private-folders.png)
-![Quick find](images/quick-find.png)
