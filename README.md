@@ -3,11 +3,13 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.2/Backmarks-Windows-0.32.2-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.2/Backmarks-Windows-0.32.2-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a>
 </p>
+
+https://github.com/user-attachments/assets/5dd1a8b4-a906-46f0-9ee9-4979cffd3169
 
 ![Backmarks for Windows](images/library.png)
 
@@ -74,7 +76,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - Then choose how they go back:
   - **Put them in a Backmarks folder**: one new folder called "Backmarks". Everything already in the browser stays as it is.
   - **Add only what's missing**: only the bookmarks the browser doesn't have yet.
-  - **Replace everything**: the browser ends up with exactly what you organized. **Not ready for Chrome on Windows yet**: if you choose it there, Backmarks says so and changes nothing.
+  - **Replace everything**: the browser ends up with exactly what you organized. In Chrome, Backmarks puts them in for you. Signed in to Google? You delete the old ones in Chrome and click Save in Account; Backmarks shows you when. (Not ready for Chrome profiles with Google's older kind of sync: Backmarks tells you and changes nothing.)
 - First, Backmarks **backs up** that browser's current bookmarks.
 - **Your folders, your subfolders and every bookmark's original date** go back. Every name, link and date is checked. Empty folders are sent too (you can turn that off in Settings).
 - **How it works:** Backmarks makes one file, checks it, and shows you the clicks to import it into your browser.
@@ -144,7 +146,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.32.2-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.2/Backmarks-Windows-0.32.2-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.32.3-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.
