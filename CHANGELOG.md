@@ -5,7 +5,7 @@ Every version stays on the [Releases page](https://github.com/Backwatcher/backma
 ## 0.32.2
 
 **The first Backmarks for Windows**
-- The same app as [Backmarks for Mac](https://github.com/Backwatcher/backmarks-releases), for Windows 10 and Windows 11 (64-bit).
+- Backmarks for Windows 10 and Windows 11 (64-bit).
 - Import bookmarks and history from your browsers, or bookmarks from a file (HTML, Pocket, Raindrop, Pinboard).
 - Send to browsers: put them in a Backmarks folder, or add only what's missing.
 - Export bookmarks: your organized bookmarks in one file, on a USB stick or anywhere you choose.
