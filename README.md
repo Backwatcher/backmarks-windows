@@ -9,8 +9,6 @@
   <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.2/Backmarks-Windows-0.32.2-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a>
 </p>
 
-https://github.com/user-attachments/assets/56e1a142-aeb7-4e3f-8d4f-e8761592f862
-
 ![Backmarks for Windows](images/library.png)
 
 <table>
