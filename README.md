@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
 </p>
 
 https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
@@ -146,7 +146,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.32.3-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.3/Backmarks-Windows-0.32.3-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.32.4-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.
@@ -157,7 +157,7 @@ Works on Windows 10 and Windows 11 (64-bit).
 
 ## Free preview and full version
 - **Free preview**: import and sort your own bookmarks. You see your number of duplicates, your newest 50 bookmarks, two whole folders from your oldest bookmarks, and your newest 50 history visits. Send to browsers needs the full version.
-- **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks) and choose **Windows**. Your serial comes by email; click **Enter serial** at the top of the window, paste it, and everything unlocks.
+- **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks-windows). Your serial comes by email; click **Enter serial** at the top of the window, paste it, and everything unlocks.
 
 ## Private by design
 No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.

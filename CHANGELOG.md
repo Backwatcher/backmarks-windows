@@ -2,6 +2,10 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.32.4
+
+- The Buy button opens the page for Backmarks for Windows.
+
 ## 0.32.3
 
 **The first Backmarks for Windows**
