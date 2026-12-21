@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
 </p>
 
 https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
@@ -64,7 +64,9 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Reorder** your top folders in any order you like; Backmarks remembers it.
 - **New folder** (lands in A-to-Z place), **New folder inside** a folder, **Rename**, **Delete**, by right-click.
 - **Add bookmark** by hand: paste a link, optional name.
-- **"Always put this site here"**: after you move a website's links, Backmarks offers to send that website there every time from now on.
+- **Delete everywhere**: right-click a link, a visit, a website or a search, and it's gone from your folders and your history.
+- **Link warnings**: marks links that may be harmful, whose website is gone, or with an unusual address. On or off in Settings; your bookmarks are never uploaded.
+- **Learns from every move**: drag a link into the right folder and Backmarks makes the rule by itself. Links like it go there from then on. See or remove the rules in Settings.
 - Your own website rules: e.g. every link from a gardening website into your Garden Club folder.
 - Moves say what really happened: "12 moved to Recipes", or "All 8 are already there. Nothing moved."
 - **Undo** everything (Ctrl+Z, the last 50 changes): moves, deletes, renames, folder drags.
@@ -98,8 +100,10 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - Banking, health, email, licenses and locked folders are never checked unless you pick a link yourself.
 - Check one link, the ticked links, or a whole folder from the right-click menu.
 
-### 7. Needs review, Re-scan and Suggestions (a small AI that learns from you)
-- **Re-scan** re-sorts with your latest rules and shows "Taken from" and "Put in" for every folder. Links you placed by hand are never moved.
+### 7. Needs review, Sort and Suggestions (a small AI that learns from you)
+- **Sort**: one button sorts everything again, and every folder has its own **Sort this folder** button. You see what would move before anything does. Links you placed by hand are never moved.
+- **Tidy folders**: finds double folders by itself. Numbered copies like "Garden (1)" go back into "Garden"; when two folders only look alike, it compares what's inside and asks: merge (you pick which one stays), rename and merge, delete, or leave them.
+- **Imported**: a list of what came from which browser. The bookmarks themselves are sorted into your folders.
 - **Suggestions**: a small built-in AI learns from how **you** file your bookmarks (websites and words) and suggests a folder for each unsorted link. Accept, Skip, or "Accept the sure ones (90%+)". It keeps learning from every move you make. It runs on your computer, offline: nothing is sent anywhere.
 
 ### 8. History, kept forever
@@ -146,7 +150,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.32.4-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.32.4/Backmarks-Windows-0.32.4-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.33.3-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.
