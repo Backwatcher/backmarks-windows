@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
 </p>
 
 https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
@@ -22,13 +22,16 @@ https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
     <td width="50%"><img src="https://github.com/user-attachments/assets/fe20a352-50f0-43b3-8299-1b4c41b31102" alt="Private folders"><br><b>Private folders</b></td>
     <td width="50%"><img src="https://github.com/user-attachments/assets/894cd8c7-f507-4b8a-b174-aeda656bc4c1" alt="Quick find"><br><b>Quick find</b></td>
   </tr>
+  <tr>
+    <td colspan="2"><img src="https://github.com/user-attachments/assets/1e113701-0178-4bbf-b7b8-d41490cf387b" alt="What you save, by website"><br><b>New: what you save, by website</b></td>
+  </tr>
 </table>
 
 Backmarks brings the bookmarks and browsing history from your browsers into one library on your computer. It sorts them into folders for you, finds the duplicates, lets you organize everything the way you want, and then **sends your organized bookmarks back to your browsers.**
 
 **Works with Chrome, Edge and Firefox on Windows 10 and 11.** Tested most with Chrome. Edge, Firefox, Brave, Opera and Vivaldi are read too, but they're new on Windows: please tell us how it goes.
 
-**New:** this is the first Windows version. **[Version history](CHANGELOG.md)**
+**[Version history](CHANGELOG.md)**
 
 I built it for myself. Feedback is welcome.
 
@@ -47,7 +50,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - For each browser you choose **merge** into one library, or **keep separate** (its own top folder, e.g. "Edge").
 - Import again any time: **only new** brings in just what's new; **import fresh** also brings back bookmarks you removed from Backmarks. What you organized stays where you put it.
 - An **Import finished** box accounts for every bookmark, browser by browser.
-- **Import from a file**: any browser's bookmarks export or backup (HTML), a file made with Export bookmarks, **Pocket**, **Raindrop** and **Pinboard** exports. Dates, tags and notes are kept.
+- **Import from a file**: any browser's bookmarks export (HTML), Firefox's own backup, a file made with Export bookmarks, **Pocket**, **Raindrop** and **Pinboard** exports. Dates, tags and notes are kept.
 - **Real creation dates.** Every bookmark keeps the date its browser has for it. No date anywhere? It says Unknown, never today.
 
 ### 2. Sorted for you, automatically
@@ -85,6 +88,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Edge and Firefox, Replace everything:** clear the old bookmarks, then import the file.
 - **Dates:** tested in Chrome on Windows: every original date is kept.
 - **Big libraries:** Google, Microsoft and Mozilla decide how fast bookmarks reach your account and your other devices. Tens of thousands can take many hours. A Google account holds at most 100,000 bookmarks.
+- **Locked folders:** you choose each time: send them as normal folders, or keep them only in Backmarks.
 - Dupes and dead links are left out, so your browser ends up clean.
 - A **Back** button on every choice window.
 
@@ -97,11 +101,12 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ### 6. Dead links
 - **Check links** visits your bookmarks to find pages that are gone (website gone, or page not found). Asks first; you can stop any time.
 - Dead links go to the red **Dead folder** to check and delete.
+- **Probably gone**: pages that answer but look gone. They say "page not found" or "no longer available", an old article now opens the website's front page, or the website is for sale. They get their own list, with the reason, so you can look before you decide. They're never called dead.
 - Banking, health, email, licenses and locked folders are never checked unless you pick a link yourself.
 - Check one link, the ticked links, or a whole folder from the right-click menu.
 
 ### 7. Needs review, Sort and Suggestions (a small AI that learns from you)
-- **Sort**: one button sorts everything again, and every folder has its own **Sort this folder** button. You see what would move before anything does. Links you placed by hand are never moved.
+- **Sort**: one button sorts everything again, and every folder has its own **Sort this folder** button. You see what would move before anything does. Links you placed by hand are never moved. Links waiting in a topic go into the website's own folder, when you have one.
 - **Tidy folders**: finds double folders by itself. Numbered copies like "Garden (1)" go back into "Garden"; when two folders only look alike, it compares what's inside and asks: merge (you pick which one stays), rename and merge, delete, or leave them.
 - **Imported**: a list of what came from which browser. The bookmarks themselves are sorted into your folders.
 - **Suggestions**: a small built-in AI learns from how **you** file your bookmarks (websites and words) and suggests a folder for each unsorted link. Accept, Skip, or "Accept the sure ones (90%+)". It keeps learning from every move you make. It runs on your computer, offline: nothing is sent anywhere.
@@ -117,6 +122,14 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ### 9. Your Story, On This Day, Favorites
 - **Your Story**: most visited websites, this time last year, most bookmarked websites, top topics, top searches, the hour and weekday you browse most, busiest days, bookmarks added year by year, where your bookmarks begin. Go back any time, up to 30 years: the last 1, 5, 10, 20 or 30 years, any full year, any month, one day, or any start and end date. Top searches follow the dates you pick; click one to open it in your browser.
+- **New: What you save, by website** (in Your Story): a glowing 3D chart that shows at a glance what you save most, and when.
+  - One ridge per website: your 100 busiest, the busiest in front. Time runs from left to right. Height and color show how many (red many, blue few), with a color bar that gives the real numbers.
+  - Four boxes on top: how many in these dates, your most saved website, your busiest hour, day, week or month, and your busiest season or weekday.
+  - The 5 highest peaks are named, with a line to each. Every 10th website is named along the side.
+  - Point anywhere on the colors to see the website, the time and the number. Click to see those bookmarks, and click one to open it.
+  - The busiest spots glow brighter and dimmer, and a ring pulses on the 5 peaks, so you can pinpoint them. It stays still if Windows animations are off.
+  - **Saved** (from your bookmarks, back to your oldest one) or **Visited** (from your history). 1 day by hours, 7 days, 30 days, 3 months or 12 months, by day, week or month; **Earlier** and **Later** move through time.
+  - One huge import day is cut off at the top and named, so it doesn't flatten everything else. Bookmarks without a date are left out and counted. Locked folders stay out while locked.
 - **From your oldest bookmarks**: two folders from way back, on the first page.
 - **On This Day**: bookmarks you saved on today's date in earlier years.
 - **Favorites**: right-click any bookmark > Add to Favorites.
@@ -129,17 +142,21 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ### 11. Private folders
 - Lock **any** folder with its own password, or open it with **Windows Hello** (face, fingerprint or PIN).
 - Banking & Money and Restricted start locked.
-- Links in a locked folder are hidden everywhere: All bookmarks, search, history, Your Story, dupes.
+- **NSFW links sort themselves into Restricted**, into the subfolder whose name matches. If you turn it on in Settings, a link that only looks like it may be NSFW is checked on its website in the background (just the top of the page, never pictures; off at the start).
+- Links in a locked folder are hidden everywhere in Backmarks: All bookmarks, search, history, Your Story, dupes.
+- **A lock works only in Backmarks, not in your browser.** At every Send to browsers, Backmarks asks what to do with locked folders: send them as normal folders, or keep them only in Backmarks.
 - Unlocked folders stay open until you quit or pick **Lock now**.
 
-### 12. Tags, notes, reminders, offline copies, sharing
+### 12. Tags, notes, reminders, Watch Later, Reader Mode, sharing
 - **Tags and a note** on any bookmark (search finds them).
 - **Remind me** later on any bookmark; a yellow light shows when it's due.
+- **Watch Later**: one list for the videos you saved. Right-click to add one, mark it as watched, or take it off. The bookmark stays in its folder.
 - **Save a copy offline** of a page or a whole folder, to read even if the site disappears.
+- **Reader Mode**: read a saved page as clean text with its pictures, without ads or menus, also with no internet.
 - **Share a folder** as a web page, a PDF (clickable links) or a spreadsheet.
 
 ### 13. Bookmark health, backups and the rest
-- **Bookmark health**: one score, with a fix button for every problem (Needs review, dupes, dead links, not opened in a year).
+- **Bookmark health**: one score, with a fix button for every problem (Needs review, dupes, dead links, pages that are probably gone, links with a warning, not opened in a year).
 - **Backups**: made automatically before every import and every Send to browsers and before clearing your Backmarks library (newest 10 kept), plus **Create backup** (one small zip, saved where you choose) and **Restore in Backmarks**.
 - **Export bookmarks** (full version): your organized bookmarks in one file, on a USB stick or anywhere you choose, for safekeeping. Any browser can open or import it. Folders and original dates are kept, and every bookmark is checked. Locked folders are left out unless you tick them.
 - Light, dark or match Windows.
@@ -150,7 +167,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.33.3-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.3/Backmarks-Windows-0.33.3-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.33.4-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.
@@ -164,4 +181,4 @@ Works on Windows 10 and Windows 11 (64-bit).
 - **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks-windows). Your serial comes by email; click **Enter serial** at the top of the window, paste it, and everything unlocks.
 
 ## Private by design
-No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, and to check links or save offline copies when you ask it to.
+No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, to check links or save offline copies when you ask it to, and for the link warnings: it downloads a public list of harmful websites about once a week and looks up whether websites you visit often still exist (on or off in Settings). If you turn it on in Settings (off at the start), it also reads the top of the page of links that may be NSFW, to file them.
