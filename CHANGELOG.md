@@ -2,6 +2,18 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.34.0
+
+- New: See an old copy. A dead or probably gone link has a button that opens the page at the Internet Archive, as close as possible to the day you saved it. Also in the right-click menu.
+- New: dupes remember their folder. The line under each one says where it was, and a right-click puts it back there.
+- New: a forgotten bookmark each day, at the top of All bookmarks. Never from a locked folder. Off in Settings if you don't want it.
+- New: tracking tags. Bookmark health shows links with tags like utm_source or fbclid, with examples, and takes them off when you say so. The original link is kept: right-click › Put the original link back.
+- New: search looks inside the pages you saved offline too, and shows the sentence where the words were found.
+- New: Clean up names (in Suggestions). Suggests better names for ones with a number in front, the website's name at the end, or a link as the name. You see old and new side by side and untick what should stay. Put the old name back any time.
+- New: drop a bookmarks file into the window to import it.
+- New: right-click Backmarks in the taskbar for Quick find, Import bookmarks and Favorites.
+- New: an icon by the clock, if you turn it on in Settings. Click it for Quick find. Backmarks can also keep running there when you close the window; your locked folders lock again.
+
 ## 0.33.4
 
 - New: Reader Mode. Read a page you saved offline as clean text with its pictures, without ads or menus, also with no internet. Right-click › Read in Reader Mode.

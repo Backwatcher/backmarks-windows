@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.0/Backmarks-Windows-0.34.0-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.0/Backmarks-Windows-0.34.0-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
 </p>
 
 https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
@@ -51,6 +51,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - Import again any time: **only new** brings in just what's new; **import fresh** also brings back bookmarks you removed from Backmarks. What you organized stays where you put it.
 - An **Import finished** box accounts for every bookmark, browser by browser.
 - **Import from a file**: any browser's bookmarks export (HTML), Firefox's own backup, a file made with Export bookmarks, **Pocket**, **Raindrop** and **Pinboard** exports. Dates, tags and notes are kept.
+- **New: drop a bookmarks file** anywhere in the window to import it. Backmarks asks first and makes a backup.
 - **Real creation dates.** Every bookmark keeps the date its browser has for it. No date anywhere? It says Unknown, never today.
 
 ### 2. Sorted for you, automatically
@@ -97,6 +98,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - A duplicate = the **same name and the same link**. One copy stays in its folder; extra copies go to **Dupes**, in one folder per website. Example: one spaghetti recipe stays in Cooking › Spaghetti, the extra goes to Dupes › allrecipes.
 - **Re-check** rescans everything from scratch and tells you what changed.
 - Setting: don't bring in duplicates at all.
+- **New: dupes remember their folder.** The line under each extra copy says where it was ("was in Recipes"), and a right-click puts it back there.
 
 ### 6. Dead links
 - **Check links** visits your bookmarks to find pages that are gone (website gone, or page not found). Asks first; you can stop any time.
@@ -104,12 +106,14 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Probably gone**: pages that answer but look gone. They say "page not found" or "no longer available", an old article now opens the website's front page, or the website is for sale. They get their own list, with the reason, so you can look before you decide. They're never called dead.
 - Banking, health, email, licenses and locked folders are never checked unless you pick a link yourself.
 - Check one link, the ticked links, or a whole folder from the right-click menu.
+- **New: See an old copy.** A dead or probably gone link has a button that opens the page at the Internet Archive (web.archive.org), as close as possible to the day you saved it.
 
 ### 7. Needs review, Sort and Suggestions (a small AI that learns from you)
 - **Sort**: one button sorts everything again, and every folder has its own **Sort this folder** button. You see what would move before anything does. Links you placed by hand are never moved. Links waiting in a topic go into the website's own folder, when you have one.
 - **Tidy folders**: finds double folders by itself. Numbered copies like "Garden (1)" go back into "Garden"; when two folders only look alike, it compares what's inside and asks: merge (you pick which one stays), rename and merge, delete, or leave them.
 - **Imported**: a list of what came from which browser. The bookmarks themselves are sorted into your folders.
 - **Suggestions**: a small built-in AI learns from how **you** file your bookmarks (websites and words) and suggests a folder for each unsorted link. Accept, Skip, or "Accept the sure ones (90%+)". It keeps learning from every move you make. It runs on your computer, offline: nothing is sent anywhere.
+- **New: Clean up names** (in Suggestions): better names for bookmarks with a number in front, the website's name at the end, or a whole link as the name. You see every old and new name first and untick what should stay. Undo, or right-click > Put the old name back.
 
 ### 8. History, kept forever
 - Chrome forgets your history after about 90 days. **Backmarks keeps it forever**, from every browser, in one timeline with a browser label on each visit.
@@ -133,11 +137,15 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **From your oldest bookmarks**: two folders from way back, on the first page.
 - **On This Day**: bookmarks you saved on today's date in earlier years.
 - **Favorites**: right-click any bookmark > Add to Favorites.
+- **New: a forgotten bookmark each day** at the top of All bookmarks ("You saved this in 2014"): Open, Another one, or Not today. Never from a locked folder. Off in Settings if you don't want it.
 
 ### 10. Find anything
 - One **search** box finds bookmarks (names, links, tags, notes) and history visits.
+- **New: search inside your saved pages.** Pages you saved offline are searched too, with the sentence where the words were found.
 - Tick search results and move or delete them all at once.
 - **Quick find from any app: Ctrl+Shift+B** brings Backmarks forward with a search box (Ctrl+K inside the app). Type, arrows, Enter opens it.
+- **New: right-click Backmarks in the taskbar** for Quick find, Import bookmarks and Favorites, even before Backmarks is open.
+- **New: an icon by the clock** (turn it on in Settings): click it for Quick find. Backmarks can also keep running there when you close the window. Your private folders lock again when the window hides.
 
 ### 11. Private folders
 - Lock **any** folder with its own password, or open it with **Windows Hello** (face, fingerprint or PIN).
@@ -157,6 +165,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 
 ### 13. Bookmark health, backups and the rest
 - **Bookmark health**: one score, with a fix button for every problem (Needs review, dupes, dead links, pages that are probably gone, links with a warning, not opened in a year).
+- **New: tracking tags.** Bookmark health shows links with tags like utm_source or fbclid, with examples before and after, and takes them off when you click Clean. Links with a login code are never touched, and the original link is kept: right-click > Put the original link back.
 - **Backups**: made automatically before every import and every Send to browsers and before clearing your Backmarks library (newest 10 kept), plus **Create backup** (one small zip, saved where you choose) and **Restore in Backmarks**.
 - **Export bookmarks** (full version): your organized bookmarks in one file, on a USB stick or anywhere you choose, for safekeeping. Any browser can open or import it. Folders and original dates are kept, and every bookmark is checked. Locked folders are left out unless you tick them.
 - Light, dark or match Windows.
@@ -167,7 +176,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.33.4-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.33.4/Backmarks-Windows-0.33.4-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.34.0-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.0/Backmarks-Windows-0.34.0-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.
@@ -181,4 +190,4 @@ Works on Windows 10 and Windows 11 (64-bit).
 - **Full version, $19.95 one time** (no subscription): [buy here](https://backmarks.gumroad.com/l/backmarks-windows). Your serial comes by email; click **Enter serial** at the top of the window, paste it, and everything unlocks.
 
 ## Private by design
-No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, to check links or save offline copies when you ask it to, and for the link warnings: it downloads a public list of harmful websites about once a week and looks up whether websites you visit often still exist (on or off in Settings). If you turn it on in Settings (off at the start), it also reads the top of the page of links that may be NSFW, to file them.
+No account. No cloud. Your bookmarks and history never leave your computer. Backmarks only goes online to check for updates, to check links or save offline copies when you ask it to, to open an old copy at the Internet Archive when you click it, and for the link warnings: it downloads a public list of harmful websites about once a week and looks up whether websites you visit often still exist (on or off in Settings). If you turn it on in Settings (off at the start), it also reads the top of the page of links that may be NSFW, to file them.
