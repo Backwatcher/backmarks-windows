@@ -2,6 +2,10 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.34.2
+
+- Send feedback now goes to the Backmarks support address, the same one as on the website and in your serial email.
+
 ## 0.34.1
 
 - New: Send feedback. A yellow button at the bottom of the left list opens a box for your email and a message (questions, ideas, something that doesn't work). Click Send and it reaches us; we answer by email. Only your email, your message and the Backmarks version are sent, never your bookmarks or history.
