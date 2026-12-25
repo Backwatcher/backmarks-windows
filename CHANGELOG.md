@@ -2,6 +2,10 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.34.1
+
+- New: Send feedback. A yellow button at the bottom of the left list opens a box for your email and a message (questions, ideas, something that doesn't work). Click Send and it reaches us; we answer by email. Only your email, your message and the Backmarks version are sent, never your bookmarks or history.
+
 ## 0.34.0
 
 - New: See an old copy. A dead or probably gone link has a button that opens the page at the Internet Archive, as close as possible to the day you saved it. Also in the right-click menu.
