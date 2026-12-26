@@ -3,10 +3,10 @@
 **I had 147,000 bookmarks and couldn't find anything. So I built Backmarks.**
 
 <p align="center">
-  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.3/Backmarks-Windows-0.34.3-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
+  <a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.4/Backmarks-Windows-0.34.4-Setup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20for%20Windows-Free%20to%20try-0A84FF?style=for-the-badge" alt="Download Backmarks for Windows" width="420"></a>
 </p>
 <p align="center">
-  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.3/Backmarks-Windows-0.34.3-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
+  <b><a href="https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.4/Backmarks-Windows-0.34.4-Setup.exe">⬇️ Download Backmarks for Windows</a></b> (free preview) · Full version $19.95 one time: <a href="https://backmarks.gumroad.com/l/backmarks-windows">Buy</a>
 </p>
 
 https://github.com/user-attachments/assets/4d1bdb71-e0f1-402f-88ea-649e21757257
@@ -67,6 +67,8 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Drag whole folders**: onto another folder to put it inside, or above another folder to move it to that spot (a blue line shows where it lands).
 - **Reorder** your top folders in any order you like; Backmarks remembers it.
 - **New folder** (lands in A-to-Z place), **New folder inside** a folder, **Rename**, **Delete**, by right-click.
+- **New: folders inside topics.** Right-click a topic like Food & Recipes > New folder inside, and make Food & Recipes › Desserts. Drag links and folders into it like into any folder.
+- **New: Archive.** Done with a link but want to keep it? Right-click > Move to Archive. Sort never moves it out, and it doesn't teach Backmarks to file new links there.
 - **Add bookmark** by hand: paste a link, optional name.
 - **Delete everywhere**: right-click a link, a visit, a website or a search, and it's gone from your folders and your history.
 - **Link warnings**: marks links that may be harmful, whose website is gone, or with an unusual address. On or off in Settings; your bookmarks are never uploaded.
@@ -90,7 +92,8 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 - **Dates:** tested in Chrome on Windows: every original date is kept.
 - **Big libraries:** Google, Microsoft and Mozilla decide how fast bookmarks reach your account and your other devices. Tens of thousands can take many hours. A Google account holds at most 100,000 bookmarks.
 - **Locked folders:** you choose each time: send them as normal folders, or keep them only in Backmarks.
-- Dupes and dead links are left out, so your browser ends up clean.
+- **New: see before you send.** The last window shows, for each browser, how many bookmarks and folders go in and what's left out. Back or Cancel changes nothing.
+- Dupes and dead links are left out, so your browser ends up clean. **New: Also send dupes** (a tick in that last window, remembered): each dupe goes into a "Duplicates" folder inside the folder its original is in.
 - A **Back** button on every choice window.
 
 ### 5. Duplicates
@@ -177,7 +180,7 @@ No account. No cloud. Nothing is uploaded. Everything stays on your computer.
 ---
 
 ## Download and install
-1. **[Download Backmarks-Windows-0.34.3-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.3/Backmarks-Windows-0.34.3-Setup.exe)** and double-click it.
+1. **[Download Backmarks-Windows-0.34.4-Setup.exe](https://github.com/Backwatcher/backmarks-windows/releases/download/v0.34.4/Backmarks-Windows-0.34.4-Setup.exe)** and double-click it.
 2. **"Windows protected your PC"?** Backmarks is new, so Windows may show a blue box with only a Don't run button. Click the small **More info** link under the text, then **Run anyway**.
 3. Click **Install**. No administrator password is needed. At the end, click **Finish**.
 4. Click **Import bookmarks**.

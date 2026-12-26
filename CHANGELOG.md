@@ -2,6 +2,13 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.34.4
+
+- New: folders inside topics. Right-click a topic (Food & Recipes, Travel...) › New folder inside. Drag bookmarks and folders into it. Renaming one of your own topics takes its folders along.
+- New: Archive. Right-click a bookmark › Move to Archive, for links you're done with but want to keep. Sort leaves them there, and moving a link to Archive never makes a rule.
+- New: Send to browsers shows what goes in before anything is written: for each browser, how many bookmarks and folders, and what's left out.
+- New: Also send dupes (a tick in that window, remembered). Each dupe goes into a "Duplicates" folder inside the folder its original is in. Dupes whose folder isn't known stay out.
+
 ## 0.34.3
 
 - Importing two or more browsers together with Merge no longer lists a folder once per browser. Libraries already saved that way are cleaned when Backmarks opens. Your bookmarks were never affected.
