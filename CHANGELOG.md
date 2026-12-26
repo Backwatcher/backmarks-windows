@@ -2,6 +2,12 @@
 
 Every version stays on the [Releases page](https://github.com/Backwatcher/backmarks-windows/releases). Newest first.
 
+## 0.34.3
+
+- Importing two or more browsers together with Merge no longer lists a folder once per browser. Libraries already saved that way are cleaned when Backmarks opens. Your bookmarks were never affected.
+- After a wrong folder password, the password box keeps the cursor, so you can type again right away.
+- When Send feedback can't send a message, it now shows what the mail service said, not only "check your internet".
+
 ## 0.34.2
 
 - Send feedback now goes to the Backmarks support address, the same one as on the website and in your serial email.
